@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_Infinix-X688B.mk
+    $(LOCAL_DIR)/twrp_Infinix_X688B.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_Infinix-X688B-user \
-    twrp_Infinix-X688B-userdebug \
-    twrp_Infinix-X688B-eng
+    twrp_Infinix_X688B-user \
+    twrp_Infinix_X688B-userdebug \
+    twrp_Infinix_X688B-eng
