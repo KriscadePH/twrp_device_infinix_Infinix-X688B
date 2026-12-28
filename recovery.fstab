@@ -1,7 +1,7 @@
-/system_root              ext4     system                                                   flags=display="System";logical;backup=0
-/system_ext               ext4     system_ext                                               flags=display="System Ext";logical;backup=0
-/vendor                   ext4     vendor                                                   flags=display="Vendor";logical;backup=0
-/product                  ext4     product                                                  flags=display="Product";logical;backup=0
+/system_root              ext4     system                                                   flags=display="System";logical;ro;first_stage_mount;backup=0
+/system_ext               erofs    system_ext                                               flags=display="System Ext";logical;ro;first_stage_mount;backup=0
+/vendor                   erofs    vendor                                                   flags=display="Vendor";logical;ro;first_stage_mount;backup=0
+/product                  erofs    product                                                  flags=display="Product";logical;ro;first_stage_mount;backup=0
 /metadata                 ext4     /dev/block/platform/bootdevice/by-name/md_udc            flags=display="Metadata"
 /data                     f2fs     /dev/block/platform/bootdevice/by-name/userdata          flags=display="Data";fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized,keydirectory=/metadata/vold/metadata_encryption
 /cache                    ext4     /dev/block/platform/bootdevice/by-name/cache             flags=display="Cache"
